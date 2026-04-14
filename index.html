@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HookLab Reels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Pesquisa real + roteiro pronto</p>
+        <h1>Gere roteiros para Reels com gancho forte e estrutura de 3 atos.</h1>
+        <p class="hero-text">
+          Você informa o nicho e o contexto. O app pesquisa hooks relacionados na internet,
+          seleciona ângulos fortes e devolve um roteiro de até 1 minuto com abertura, desenvolvimento e fechamento.
+        </p>
+      </div>
+      <div class="hero-card">
+        <p class="card-label">Base estratégica usada pelo app</p>
+        <ul class="principles">
+          <li>Gancho nos primeiros 3-6 segundos</li>
+          <li>Promessa clara ou curiosidade imediata</li>
+          <li>3 atos comprimidos para retenção curta</li>
+          <li>Fechamento com CTA leve e natural</li>
+        </ul>
+      </div>
+    </section>
+
+    <main class="app-grid">
+      <section class="panel input-panel">
+        <div class="panel-head">
+          <h2>Briefing</h2>
+          <p>Descreva o vídeo que você quer criar.</p>
+        </div>
+
+        <form id="script-form">
+          <label>
+            Nicho
+            <input id="niche" name="niche" type="text" placeholder="Ex.: skincare, marketing imobiliário, nutrição esportiva" required>
+          </label>
+
+          <label>
+            Contexto
+            <textarea id="context" name="context" rows="5" placeholder="Ex.: Quero um Reel sobre 3 erros que impedem corretores de fechar visita pelo Instagram." required></textarea>
+          </label>
+
+          <label>
+            Objetivo
+            <input id="goal" name="goal" type="text" placeholder="Ex.: gerar comentários, salvar, vender consultoria">
+          </label>
+
+          <button id="submit-button" type="submit">Pesquisar hooks e gerar roteiro</button>
+        </form>
+      </section>
+
+      <section class="panel output-panel">
+        <div class="panel-head">
+          <h2>Roteiro</h2>
+          <p>Resultado baseado em hooks pesquisados e fórmulas de retenção.</p>
+        </div>
+
+        <div id="status" class="status">Preencha o briefing para gerar o roteiro.</div>
+
+        <div id="result" class="result hidden">
+          <div class="result-section">
+            <h3>Gancho recomendado</h3>
+            <p id="hook-output"></p>
+          </div>
+
+          <div class="result-section">
+            <h3>Estrutura de 3 atos</h3>
+            <div id="acts-output" class="acts"></div>
+          </div>
+
+          <div class="result-section">
+            <h3>Roteiro falado</h3>
+            <p id="script-output"></p>
+          </div>
+
+          <div class="result-section">
+            <h3>Hooks encontrados na web</h3>
+            <div id="research-output" class="research-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
